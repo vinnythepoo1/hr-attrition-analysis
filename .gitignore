@@ -1,0 +1,19 @@
+# Environment variables (contains passwords/credentials — NEVER commit this)
+.env
+# Python
+__pycache__/
+*.pyc
+*.pyo
+.ipynb_checkpoints/
+venv/
+env/
+ 
+# Jupyter
+.jupyter/
+ 
+# OS files
+.DS_Store
+Thumbs.db
+ 
+# Data files (optional — uncomment if you don't want to push raw data)
+# data/*.csv
